@@ -1,0 +1,12 @@
+
+.carousel-item{
+margin-left: 280px;
+width: 100%;
+}
+.carousel-item img{
+    width: 800px;
+    height: 500px;
+}
+h5{ 
+    color: white;
+}
